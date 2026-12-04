@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- CUSTOMIZE: Update title and description for your GitHub Pages site -->
+  <title>Naman Kumar — Developer Portfolio</title>
+  <meta name="description" content="Personal developer portfolio hosted on GitHub Pages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .glass-nav {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-slate-50/85 dark:bg-slate-950/85 glass-nav">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 font-semibold text-base tracking-tight text-slate-900 dark:text-white shrink-0">
+        <span class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center text-sm font-bold">NK</span>
+        <span>Naman Kumar</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">About</a>
+        <a href="#projects" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Projects</a>
+        <a href="#experience" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Experience</a>
+        <a href="#skills" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Skills</a>
+        <a href="#contact" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle" type="button" aria-label="Toggle color theme"
+          class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+        </button>
+
+        <a href="#contact"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium transition-colors">
+          <span>Hire Me</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false"
+          class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1">
+      <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">About</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Projects</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Experience</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Skills</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Contact</a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-6">
+
+    <!-- Hero Section -->
+    <section id="about" class="py-16 sm:py-24 border-b border-slate-200/80 dark:border-slate-800/80">
+      <div class="flex flex-col-reverse md:flex-row md:items-center justify-between gap-10">
+        <div class="max-w-2xl space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200/80 dark:border-indigo-800/70 text-indigo-700 dark:text-indigo-300 text-xs font-medium">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <!-- CUSTOMIZE: Availability status -->
+            <span>Open to new opportunities</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+            <!-- CUSTOMIZE: Name and Role -->
+            Hi, I'm <span class="text-indigo-600 dark:text-indigo-400">Naman Kumar</span>.<br />
+            Software Engineer &amp; Builder.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+            <!-- CUSTOMIZE: Short bio -->
+            I design and build reliable web applications, developer tools, and clean user interfaces. Replace this intro with a couple of sentences about your focus, stack, and what you enjoy shipping.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#projects"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium shadow-sm transition-colors">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="https://github.com/Namankumar21" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-medium transition-colors">
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/naman-kumar-77809a454/" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-medium transition-colors">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:namanranchi21@gmail.com"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-medium transition-colors">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              <span>Gmail</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Neutral Avatar Placeholder (replace with your <img> if desired) -->
+        <div class="shrink-0">
+          <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl bg-gradient-to-br from-indigo-500/15 via-slate-200/60 to-sky-500/15 dark:from-indigo-500/20 dark:via-slate-800 dark:to-sky-500/20 border border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 shadow-sm">
+            <i data-lucide="user" class="w-12 h-12 sm:w-14 sm:h-14 stroke-[1.5]"></i>
+            <span class="text-[11px] font-medium mt-1.5 tracking-wide uppercase">Your Photo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 border-b border-slate-200/80 dark:border-slate-800/80">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Featured Projects</h2>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Filter by category or click any card to view details.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div id="project-filters" class="flex flex-wrap gap-2" role="tablist" aria-label="Project categories">
+          <button type="button" data-filter="all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-600 text-white transition-colors">All</button>
+          <button type="button" data-filter="web" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Web Apps</button>
+          <button type="button" data-filter="oss" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Open Source</button>
+          <button type="button" data-filter="tools" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Tools</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Rendered by JS from projectsData -->
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16 border-b border-slate-200/80 dark:border-slate-800/80">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Experience</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Roles, teams, and key contributions.</p>
+      </div>
+
+      <!-- CUSTOMIZE: Replace with your roles and dates -->
+      <div class="space-y-6">
+        <article class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h3 class="text-base font-semibold text-slate-900 dark:text-white">Senior Software Engineer &middot; Company Name</h3>
+            <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2024 &mdash; Present</span>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Describe your primary responsibilities, architecture work, and measurable impact (e.g., latency reductions, reliability improvements, or shipped features).
+          </p>
+        </article>
+
+        <article class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h3 class="text-base font-semibold text-slate-900 dark:text-white">Software Developer &middot; Previous Company</h3>
+            <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2021 &mdash; 2024</span>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Highlight key products built, cross-functional collaboration, and core technologies used in production.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 border-b border-slate-200/80 dark:border-slate-800/80">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Skills &amp; Stack</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Languages, frameworks, and tools I work with.</p>
+      </div>
+
+      <!-- CUSTOMIZE: Update skill categories and badges -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="flex items-center gap-2 text-sm font-semibold text-slate-900 dark:text-white mb-3">
+            <i data-lucide="code-2" class="w-4 h-4 text-indigo-600 dark:text-indigo-400"></i>
+            <span>Frontend</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">HTML / CSS</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">TypeScript</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">React</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="flex items-center gap-2 text-sm font-semibold text-slate-900 dark:text-white mb-3">
+            <i data-lucide="server" class="w-4 h-4 text-indigo-600 dark:text-indigo-400"></i>
+            <span>Backend</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Node.js</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">PostgreSQL</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">REST / GraphQL</span>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="flex items-center gap-2 text-sm font-semibold text-slate-900 dark:text-white mb-3">
+            <i data-lucide="wrench" class="w-4 h-4 text-indigo-600 dark:text-indigo-400"></i>
+            <span>Tooling &amp; Cloud</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Git &amp; GitHub Actions</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Docker</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Linux</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CI / CD</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+        <div class="space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Get in Touch</h2>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+            Have a project in mind or want to connect? Send a message using the form or copy my email address directly.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a id="email-display" href="mailto:namanranchi21@gmail.com"
+              class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-mono text-slate-700 dark:text-slate-300 hover:border-indigo-400 dark:hover:border-indigo-500 transition-colors">
+              namanranchi21@gmail.com
+            </a>
+            <button id="copy-email-btn" type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200 transition-colors">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Static-friendly Contact Form (connect to Formspree/Web3Forms for live submissions) -->
+        <form id="contact-form" class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+          <div>
+            <label for="contact-name" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">Name</label>
+            <input id="contact-name" name="name" type="text" required placeholder="Your name"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="contact-email" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">Email</label>
+            <input id="contact-email" name="email" type="email" required placeholder="you@example.com"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="contact-message" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">Message</label>
+            <textarea id="contact-message" name="message" rows="3" required placeholder="Tell me about your project..."
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+          </div>
+          <button type="submit"
+            class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium transition-colors">
+            <i data-lucide="send" class="w-4 h-4"></i>
+            <span>Send Message</span>
+          </button>
+          <p id="form-status" class="hidden text-xs text-emerald-600 dark:text-emerald-400 font-medium pt-1"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-8 mt-8">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+      <p>&copy; <span id="year-span"></span> Naman Kumar. Hosted on GitHub Pages.</p>
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/Namankumar21" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 dark:hover:text-white transition-colors">GitHub</a>
+        <a href="https://www.linkedin.com/in/naman-kumar-77809a454/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 dark:hover:text-white transition-colors">LinkedIn</a>
+        <a href="mailto:namanranchi21@gmail.com" class="hover:text-slate-900 dark:hover:text-white transition-colors">Gmail</a>
+        <a href="#top" class="hover:text-slate-900 dark:hover:text-white transition-colors">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="w-full max-w-lg rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-xl space-y-4">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-category" class="text-xs font-medium uppercase tracking-wider text-indigo-600 dark:text-indigo-400"></span>
+          <h3 id="modal-title" class="text-xl font-bold text-slate-900 dark:text-white mt-0.5"></h3>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Close modal"
+          class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <p id="modal-description" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+      <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+      <div class="flex items-center gap-3 pt-2 border-t border-slate-200 dark:border-slate-800">
+        <a id="modal-repo-link" href="https://github.com/Namankumar21" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-medium hover:opacity-90 transition-opacity">
+          <i data-lucide="github" class="w-3.5 h-3.5"></i>
+          <span>Source Code</span>
+        </a>
+        <a id="modal-demo-link" href="https://namankumar21.github.io" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          <span>Live Demo</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // CUSTOMIZE: Update your projects here
+    const projectsData = [
+      {
+        id: 'proj-1',
+        title: 'Project One',
+        category: 'web',
+        categoryLabel: 'Web App',
+        summary: 'A responsive web application built with modern frontend tooling and clean state management.',
+        details: 'Replace this with a concise case study: the problem solved, architectural choices, performance optimizations, and outcome.',
+        tags: ['TypeScript', 'React', 'Tailwind CSS'],
+        repoUrl: 'https://github.com/Namankumar21/project-one',
+        demoUrl: 'https://namankumar21.github.io/project-one'
+      },
+      {
+        id: 'proj-2',
+        title: 'Project Two',
+        category: 'oss',
+        categoryLabel: 'Open Source',
+        summary: 'Lightweight open-source library focused on developer ergonomics and zero-dependency reliability.',
+        details: 'Highlight test coverage, documentation, API design, or community adoption milestones for your open-source package.',
+        tags: ['Node.js', 'CLI', 'GitHub Actions'],
+        repoUrl: 'https://github.com/Namankumar21/project-two',
+        demoUrl: 'https://namankumar21.github.io/project-two'
+      },
+      {
+        id: 'proj-3',
+        title: 'Project Three',
+        category: 'tools',
+        categoryLabel: 'Developer Tool',
+        summary: 'Automation utility that streamlines local workflows, linting, and static site deployments.',
+        details: 'Describe how this tool saves time, integrates with CI/CD pipelines, or simplifies repetitive engineering tasks.',
+        tags: ['Python', 'Docker', 'Automation'],
+        repoUrl: 'https://github.com/Namankumar21/project-three',
+        demoUrl: 'https://namankumar21.github.io/project-three'
+      },
+      {
+        id: 'proj-4',
+        title: 'Project Four',
+        category: 'web',
+        categoryLabel: 'Web App',
+        summary: 'Interactive data dashboard with accessible charts, keyboard navigation, and dark mode support.',
+        details: 'Share how you handled data visualization, responsive breakpoints, and accessibility standards.',
+        tags: ['JavaScript', 'Chart.js', 'CSS Grid'],
+        repoUrl: 'https://github.com/Namankumar21/project-four',
+        demoUrl: 'https://namankumar21.github.io/project-four'
+      }
+    ];
+
+    let activeFilter = 'all';
+
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      const filtered = activeFilter === 'all'
+        ? projectsData
+        : projectsData.filter(p => p.category === activeFilter);
+
+      grid.innerHTML = filtered.map(project => `
+        <article data-project-id="${project.id}" tabindex="0" role="button"
+          class="project-card group cursor-pointer p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition-all shadow-sm hover:shadow-md flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-medium text-indigo-600 dark:text-indigo-400">${project.categoryLabel}</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors"></i>
+            </div>
+            <h3 class="text-lg font-semibold text-slate-900 dark:text-white">${project.title}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${project.summary}</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-2">
+            ${project.tags.map(tag => `<span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${tag}</span>`).join('')}
+          </div>
+        </article>
+      `).join('');
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function openProjectModal(projectId) {
+      const project = projectsData.find(p => p.id === projectId);
+      if (!project) return;
+      document.getElementById('modal-category').textContent = project.categoryLabel;
+      document.getElementById('modal-title').textContent = project.title;
+      document.getElementById('modal-description').textContent = project.details;
+      document.getElementById('modal-tags').innerHTML = project.tags
+        .map(tag => `<span class="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${tag}</span>`)
+        .join('');
+      document.getElementById('modal-repo-link').href = project.repoUrl;
+      document.getElementById('modal-demo-link').href = project.demoUrl;
+      document.getElementById('project-modal').classList.remove('hidden');
+    }
+
+    function closeProjectModal() {
+      document.getElementById('project-modal').classList.add('hidden');
+    }
+
+    function initTheme() {
+      try {
+        const saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try {
+        localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
+      } catch (e) {}
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      document.getElementById('year-span').textContent = new Date().getFullYear();
+      renderProjects();
+
+      document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
+
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.getElementById('project-filters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.filter-btn');
+        if (!btn) return;
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          const active = b.dataset.filter === activeFilter;
+          b.className = active
+            ? 'filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-600 text-white transition-colors'
+            : 'filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+        });
+        renderProjects();
+      });
+
+      const projectsGrid = document.getElementById('projects-grid');
+      projectsGrid.addEventListener('click', (e) => {
+        const card = e.target.closest('.project-card');
+        if (card) openProjectModal(card.dataset.projectId);
+      });
+      projectsGrid.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          const card = e.target.closest('.project-card');
+          if (card) {
+            e.preventDefault();
+            openProjectModal(card.dataset.projectId);
+          }
+        }
+      });
+
+      document.getElementById('modal-close-btn').addEventListener('click', closeProjectModal);
+      document.getElementById('project-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'project-modal') closeProjectModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeProjectModal();
+      });
+
+      document.getElementById('copy-email-btn').addEventListener('click', () => {
+        const email = document.getElementById('email-display').textContent.trim();
+        const label = document.getElementById('copy-email-label');
+        const setCopied = () => {
+          label.textContent = 'Copied!';
+          setTimeout(() => { label.textContent = 'Copy Email'; }, 2000);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(setCopied).catch(() => {
+            fallbackCopy(email);
+            setCopied();
+          });
+        } else {
+          fallbackCopy(email);
+          setCopied();
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      document.getElementById('contact-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const status = document.getElementById('form-status');
+        status.textContent = `Thanks, ${name || 'there'}! Form preview submitted — connect Formspree or Web3Forms in your repo to receive live emails.`;
+        status.classList.remove('hidden');
+        e.target.reset();
+      });
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
